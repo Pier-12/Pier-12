@@ -1,6 +1,6 @@
 # Salut, moi c'est Pierre 👋
 
-Étudiant en **Master Coding & Digital Innovation** à l'IIM Digital School (Nanterre), je me forme au développement web full-stack.
+Étudiant en **Bachelor Web development & innovations** à l'IIM Digital School (Nanterre), je me forme au développement web full-stack.
 J'aime construire des projets concrets, du back-end en PHP/Symfony aux interfaces en JavaScript et Tailwind.
 
 🔎 **Actuellement en recherche d'un stage en développement web** (2 à 4 mois, Île-de-France)

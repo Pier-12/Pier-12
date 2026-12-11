@@ -49,6 +49,6 @@ J'aime construire des projets concrets, du back-end en PHP/Symfony aux interface
 
 ## 📫 Me contacter
 
-- 💼 LinkedIn : Pierre Peschard([https://www.linkedin.com/in/peschardpierre/])
-- 🌐 Portfolio : Mon portfolio([https://portfolio-blue-phi-bg6e3u174g.vercel.app])
+- 💼 LinkedIn : [Pierre Peschard](https://www.linkedin.com/in/peschardpierre/)
+- 🌐 Portfolio : [Mon portfolio](https://portfolio-blue-phi-bg6e3u174g.vercel.app)
 - ✉️ Email : pierre.peschard1@gmail.com
